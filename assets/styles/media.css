@@ -1,0 +1,46 @@
+/* Медиа запросы */
+@media (max-width: 1200px) {
+
+}
+
+@media (max-width: 992px) {
+
+}
+
+/* Планшет */
+@media (max-width: 769px) {
+    .hero__title {
+        font-size: 52px;
+    }
+    .header__nav {
+        display: none;
+    }
+    .header__burger {
+        display: block;
+    }
+    .about__flex {
+        flex-direction: column;
+    }
+    .about__info {
+        max-width:none;
+    }
+    .about__cards {
+        margin-top: 40px;
+        justify-content: center;
+    }
+    .services__content {
+        flex-direction: column;
+        row-gap: 30px;
+    }
+    .services__wrapper {
+        justify-content: space-between;
+    }
+    .services__cards {
+        grid-template-columns: 1fr;
+        row-gap: 30px;
+    }
+}
+
+@media (max-width :769px ) {
+    
+}
